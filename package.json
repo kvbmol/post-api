@@ -14,5 +14,14 @@
     "express": "^5.2.1",
     "mongoose": "^9.2.1",
     "nodemon": "^3.1.11"
-  }
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kvbmol/post-api.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kvbmol/post-api/issues"
+  },
+  "homepage": "https://github.com/kvbmol/post-api#readme"
 }
